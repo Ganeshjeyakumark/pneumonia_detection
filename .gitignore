@@ -1,0 +1,4 @@
+pneumonia_model.h5
+chest_xray/
+__pycache__/
+*.pyc
